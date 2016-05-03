@@ -15,7 +15,7 @@ Localization gives the author of scripts the ability to create language packs fo
 		automatically be converted to an array.
 Example
 
-`UltimaPHP::localization("scripts/cheese", [clients array][client]->language, 0, array("cheddar", "blue", "feta", "gouda", "mozzarella"))` (I don't know what the clients array is just yet, I'll figure that out later.)
+`UltimaPHP::localization("scripts/cheese", client->language, 0, array("cheddar", "blue", "feta", "gouda", "mozzarella"))` 
 
 Let say we have a language pack in the scripts folder named "cheese" with the extension "enu". And on line 0 the file has "We eat %1%, %4%, %3%, %2%, and %0% cheeses."
 
